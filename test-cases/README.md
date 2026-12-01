@@ -2189,3 +2189,61 @@ PASS
 ### Evidence
 
 [TC-CHECKOUT-007 Verify Order Review](evidence/TC-CHECKOUT-007_Verify_Order_Review.png)
+
+# TC-CHECKOUT-008 — Verify Order Placement
+
+**Module:** Checkout  
+**Priority:** Critical  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user is logged out.
+- At least one product has been added to the shopping cart.
+- Guest checkout is available.
+- Valid test billing and shipping information has been submitted.
+- A shipping method has been selected.
+- A payment method has been selected.
+- The Order Review section is displayed.
+
+### Test Data
+- Product: Apple MacBook Pro 13-inch
+- Quantity: 2
+- Customer Type: Guest
+- Payment Method: Available test payment option.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Add a product to the shopping cart.
+3. Proceed to checkout as a guest.
+4. Complete the billing address information.
+5. Complete the shipping address information.
+6. Select an available shipping method.
+7. Select an available payment method.
+8. Complete the payment information step using test data.
+9. Review the order summary.
+10. Click **Confirm** or the final order placement button.
+11. Review the confirmation page and order details.
+
+### Expected Result
+The system should successfully place the order and display an order confirmation message or confirmation page containing the order details.
+
+### Actual Result
+The order was placed successfully, and the system displayed an order confirmation page with the order details.
+
+### Status
+PASS
+
+### Execution Date
+2026-11-30
+
+### Evidence
+
+[TC-CHECKOUT-008 Verify Order Placement](evidence/TC-CHECKOUT-008_Verify_Order_Placement.png)
