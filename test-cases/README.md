@@ -2077,6 +2077,8 @@ PASS
 
 ### Evidence
 
+[TC-CHECKOUT-005 Verify Payment Method Selection](evidence/TC-CHECKOUT-005_Verify_Payment_Method_Selection.png)
+
 # TC-CHECKOUT-006 — Verify Payment Information
 
 **Module:** Checkout  
