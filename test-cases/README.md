@@ -1968,3 +1968,57 @@ PASS
 ### Evidence
 
 [TC-CHECKOUT-004 Verify Shipping Method Selection](evidence/TC-CHECKOUT-004_Verify_Shipping_Method_Selection.png)
+
+# TC-CHECKOUT-005 — Verify Payment Method Selection
+
+**Module:** Checkout  
+**Priority:** High  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user is logged out.
+- At least one product has been added to the shopping cart.
+- Guest checkout is available.
+- Valid billing and shipping information has been submitted.
+- A shipping method has been selected.
+
+### Test Data
+- Product: Apple MacBook Pro 13-inch
+- Quantity: 2
+- Payment Method: Any available payment option.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Add a product to the shopping cart.
+3. Proceed to checkout as a guest.
+4. Enter valid billing information.
+5. Enter or confirm the shipping address.
+6. Select an available shipping method.
+7. Continue to the Payment Method section.
+8. Review the available payment methods.
+9. Select one available payment method.
+10. Click **Continue**.
+
+### Expected Result
+The system should display the available payment methods, allow the user to select one, and proceed to the next checkout step successfully.
+
+### Actual Result
+A payment method was selected successfully, and the checkout process proceeded to the next step without errors.
+
+### Status
+PASS
+
+### Execution Date
+2026-11-30
+
+### Evidence
+
+[TC-CHECKOUT-005 Verify Payment Method Selection](evidence/TC-CHECKOUT-005_Verify_Payment_Method_Selection.png)
