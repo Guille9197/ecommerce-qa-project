@@ -2132,3 +2132,111 @@ PASS
 ### Evidence
 
 [TC-CHECKOUT-006 Verify Payment Information](evidence/TC-CHECKOUT-006_Verify_Payment_Information.png)
+
+# TC-CHECKOUT-007 — Verify Order Review
+
+**Module:** Checkout  
+**Priority:** High  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user is logged out.
+- At least one product has been added to the shopping cart.
+- Guest checkout is available.
+- Valid billing and shipping information has been submitted.
+- A shipping method has been selected.
+- Payment information has been completed.
+
+### Test Data
+- Product: Apple MacBook Pro 13-inch
+- Quantity: 2
+- Payment Method: Previously selected payment option.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Add a product to the shopping cart.
+3. Proceed to checkout as a guest.
+4. Complete the billing address information.
+5. Complete the shipping address information.
+6. Select an available shipping method.
+7. Select an available payment method.
+8. Complete the payment information step.
+9. Continue to the Order Review section.
+10. Review the order details, product quantity, prices, shipping information, and total amount.
+
+### Expected Result
+The system should display an order summary containing the correct product details, quantities, prices, shipping information, and total amount before the order is placed.
+
+### Actual Result
+The Order Review section was displayed successfully, allowing the order details and summary to be reviewed before placing the order.
+
+### Status
+PASS
+
+### Execution Date
+2026-11-30
+
+### Evidence
+
+# TC-CHECKOUT-007 — Verify Order Review
+
+**Module:** Checkout  
+**Priority:** High  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user is logged out.
+- At least one product has been added to the shopping cart.
+- Guest checkout is available.
+- Valid billing and shipping information has been submitted.
+- A shipping method has been selected.
+- Payment information has been completed.
+
+### Test Data
+- Product: Apple MacBook Pro 13-inch
+- Quantity: 2
+- Payment Method: Previously selected payment option.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Add a product to the shopping cart.
+3. Proceed to checkout as a guest.
+4. Complete the billing address information.
+5. Complete the shipping address information.
+6. Select an available shipping method.
+7. Select an available payment method.
+8. Complete the payment information step.
+9. Continue to the Order Review section.
+10. Review the order details, product quantity, prices, shipping information, and total amount.
+
+### Expected Result
+The system should display an order summary containing the correct product details, quantities, prices, shipping information, and total amount before the order is placed.
+
+### Actual Result
+The Order Review section was displayed successfully, allowing the order details and summary to be reviewed before placing the order.
+
+### Status
+PASS
+
+### Execution Date
+2026-11-30
+
+### Evidence
+
+[TC-CHECKOUT-007 Verify Order Review](evidence/TC-CHECKOUT-007_Verify_Order_Review.png)
