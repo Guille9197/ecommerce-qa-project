@@ -2022,3 +2022,113 @@ PASS
 ### Evidence
 
 [TC-CHECKOUT-005 Verify Payment Method Selection](evidence/TC-CHECKOUT-005_Verify_Payment_Method_Selection.png)
+
+# TC-CHECKOUT-006 — Verify Payment Information
+
+**Module:** Checkout  
+**Priority:** High  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user is logged out.
+- At least one product has been added to the shopping cart.
+- Guest checkout is available.
+- Valid billing and shipping information has been submitted.
+- A shipping method has been selected.
+- A payment method has been selected.
+
+### Test Data
+- Product: Apple MacBook Pro 13-inch
+- Quantity: 2
+- Payment Method: Selected available payment option.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Add a product to the shopping cart.
+3. Proceed to checkout as a guest.
+4. Complete the billing address step.
+5. Complete the shipping address step.
+6. Select an available shipping method.
+7. Select an available payment method.
+8. Continue to the Payment Information section.
+9. Review the payment information displayed.
+10. Complete any required payment information fields using valid test data.
+11. Click **Continue**.
+
+### Expected Result
+The system should accept the required payment information and allow the user to proceed to the order confirmation or review step.
+
+### Actual Result
+The payment information step was completed successfully, and the checkout process proceeded to the next step.
+
+### Status
+PASS
+
+### Execution Date
+2026-11-30
+
+### Evidence
+
+# TC-CHECKOUT-006 — Verify Payment Information
+
+**Module:** Checkout  
+**Priority:** High  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user is logged out.
+- At least one product has been added to the shopping cart.
+- Guest checkout is available.
+- Valid billing and shipping information has been submitted.
+- A shipping method has been selected.
+- A payment method has been selected.
+
+### Test Data
+- Product: Apple MacBook Pro 13-inch
+- Quantity: 2
+- Payment Method: Selected available payment option.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Add a product to the shopping cart.
+3. Proceed to checkout as a guest.
+4. Complete the billing address step.
+5. Complete the shipping address step.
+6. Select an available shipping method.
+7. Select an available payment method.
+8. Continue to the Payment Information section.
+9. Review the payment information displayed.
+10. Complete any required payment information fields using valid test data.
+11. Click **Continue**.
+
+### Expected Result
+The system should accept the required payment information and allow the user to proceed to the order confirmation or review step.
+
+### Actual Result
+The payment information step was completed successfully, and the checkout process proceeded to the next step.
+
+### Status
+PASS
+
+### Execution Date
+2026-11-30
+
+### Evidence
+
+[TC-CHECKOUT-006 Verify Payment Information](evidence/TC-CHECKOUT-006_Verify_Payment_Information.png)
