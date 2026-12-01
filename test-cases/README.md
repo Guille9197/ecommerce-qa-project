@@ -1915,3 +1915,56 @@ PASS
 ### Evidence
 
 [TC-CHECKOUT-003 Verify Checkout Billing Address](evidence/TC-CHECKOUT-003_Verify_Checkout_Billing_Address.png)
+
+# TC-CHECKOUT-004 — Verify Shipping Method Selection
+
+**Module:** Checkout  
+**Priority:** High  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user is logged out.
+- At least one product has been added to the shopping cart.
+- Guest checkout is available.
+- Valid billing and shipping information has been entered.
+
+### Test Data
+- Product: Apple MacBook Pro 13-inch
+- Quantity: 2
+- Shipping Address: Valid test address.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Add a product to the shopping cart.
+3. Open the Shopping Cart and click **Checkout**.
+4. Select **Checkout as Guest**.
+5. Enter valid billing information and continue.
+6. Enter or confirm the shipping address.
+7. Continue to the Shipping Method section.
+8. Review the available shipping methods.
+9. Select one available shipping method.
+10. Click **Continue**.
+
+### Expected Result
+The system should display the available shipping methods, allow the user to select one, and proceed to the next checkout step successfully.
+
+### Actual Result
+A shipping method was selected successfully, and the checkout process proceeded to the next step without errors.
+
+### Status
+PASS
+
+### Execution Date
+2026-11-30
+
+### Evidence
+
+[TC-CHECKOUT-004 Verify Shipping Method Selection](evidence/TC-CHECKOUT-004_Verify_Shipping_Method_Selection.png)
