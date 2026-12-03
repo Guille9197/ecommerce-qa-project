@@ -2435,48 +2435,4 @@ PASS
 
 ### Evidence
 
-# TC-ORDER-004 — Verify Customer Account Logout
-
-**Module:** Orders & Customer Account  
-**Priority:** Medium  
-**Test Type:** Manual Functional Testing
-
-### Preconditions
-- The user has an existing registered customer account.
-- The user is logged in successfully.
-
-### Test Data
-- Customer Account: Existing registered account.
-
-### Environment Details
-- **Application:** nopCommerce Demo Store
-- **Environment:** Public Demo Store
-- **Platform:** Web
-- **Browser:** Google Chrome
-- **OS:** Windows
-- **URL:** https://demo.nopcommerce.com/
-
-### Test Steps
-1. Open the nopCommerce Demo Store.
-2. Log in using an existing customer account.
-3. Verify that the user is logged in.
-4. Locate the **Log out** option in the navigation menu.
-5. Click **Log out**.
-6. Review the page after logout.
-7. Verify that the login and registration options are displayed.
-
-### Expected Result
-The system should successfully log out the user, terminate the authenticated session, and display the login and registration options.
-
-### Actual Result
-The user was logged out successfully, and the login and registration options were displayed.
-
-### Status
-PASS
-
-### Execution Date
-2026-12-02
-
-### Evidence
-
 [TC-ORDER-004 Verify Customer Account Logout](evidence/TC-ORDER-004_Verify_Customer_Account_Logout.png)
