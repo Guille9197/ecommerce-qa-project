@@ -60,6 +60,10 @@ api-testing/
 - Passed: 4
 - Failed: 0
 
+### Evidence
+
+![API-001 Test Results](evidence/API-001_Get_Posts_Test_Results.png)
+
 ## Future Work
 
 - Validate response data types.
