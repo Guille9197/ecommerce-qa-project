@@ -2295,3 +2295,50 @@ PASS
 ### Evidence
 
 [TC-ORDER-001 Verify Order History](evidence/TC-ORDER-001_Verify_Order_History.png)
+
+# TC-ORDER-002 — Verify Customer Account Information
+
+**Module:** Orders & Customer Account  
+**Priority:** Medium  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user has an existing registered customer account.
+- The user is logged in successfully.
+
+### Test Data
+- Customer Account: Existing registered account.
+- Customer Information: Registered first name, last name, and email address.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Log in using an existing customer account.
+3. Navigate to **My Account**.
+4. Click **Customer info**.
+5. Review the customer information displayed.
+6. Verify the first name, last name, and email address.
+7. Compare the displayed information with the registered account details.
+
+### Expected Result
+The system should display the customer's registered information correctly, including first name, last name, and email address.
+
+### Actual Result
+The customer information was displayed successfully and matched the registered account details.
+
+### Status
+PASS
+
+### Execution Date
+2026-12-02
+
+### Evidence
+
+[TC-ORDER-002 Verify Customer Account Information](evidence/TC-ORDER-002_Verify_Customer_Account_Information.png)
