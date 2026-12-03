@@ -2247,3 +2247,51 @@ PASS
 ### Evidence
 
 [TC-CHECKOUT-008 Verify Order Placement](evidence/TC-CHECKOUT-008_Verify_Order_Placement.png)
+
+# TC-ORDER-001 — Verify Order History
+
+**Module:** Orders & Customer Account  
+**Priority:** High  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user has an existing registered customer account.
+- The user has successfully placed at least one order.
+- The user is logged in.
+
+### Test Data
+- Customer Account: Existing registered account
+- Order: Previously placed test order.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Log in using an existing customer account.
+3. Navigate to **My Account**.
+4. Click **Orders**.
+5. Review the order history page.
+6. Verify that previously placed orders are displayed.
+7. Review the available order information, including order number, date, status, and total amount.
+
+### Expected Result
+The system should display the customer's order history, including previously placed orders and relevant order information.
+
+### Actual Result
+The order history was displayed successfully, and previously placed order information was available for review.
+
+### Status
+PASS
+
+### Execution Date
+2026-12-02
+
+### Evidence
+
+[TC-ORDER-001 Verify Order History](evidence/TC-ORDER-001_Verify_Order_History.png)
