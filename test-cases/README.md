@@ -2342,3 +2342,51 @@ PASS
 ### Evidence
 
 [TC-ORDER-002 Verify Customer Account Information](evidence/TC-ORDER-002_Verify_Customer_Account_Information.png)
+
+# TC-ORDER-003 — Verify Customer Address Book
+
+**Module:** Orders & Customer Account  
+**Priority:** Medium  
+**Test Type:** Manual Functional Testing
+
+### Preconditions
+- The user has an existing registered customer account.
+- The user is logged in successfully.
+- At least one address is saved in the customer account.
+
+### Test Data
+- Customer Account: Existing registered account.
+- Address: Previously saved customer address.
+
+### Environment Details
+- **Application:** nopCommerce Demo Store
+- **Environment:** Public Demo Store
+- **Platform:** Web
+- **Browser:** Google Chrome
+- **OS:** Windows
+- **URL:** https://demo.nopcommerce.com/
+
+### Test Steps
+1. Open the nopCommerce Demo Store.
+2. Log in using an existing customer account.
+3. Navigate to **My Account**.
+4. Locate and click **Addresses**.
+5. Review the address book page.
+6. Verify that the saved customer address is displayed.
+7. Review the available address information.
+
+### Expected Result
+The system should display the customer's saved addresses and their relevant information, such as name, street address, city, state, postal code, and country.
+
+### Actual Result
+The customer address book was displayed successfully, and the saved address information was available for review.
+
+### Status
+PASS
+
+### Execution Date
+2026-12-02
+
+### Evidence
+
+[TC-ORDER-003 Verify Customer Address Book](evidence/TC-ORDER-003_Verify_Customer_Address_Book.png)
