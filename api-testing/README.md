@@ -69,3 +69,44 @@ api-testing/
 - Implement negative test scenarios.
 - Execute collections using Newman.
 - Integrate API testing with GitHub Actions.
+
+## API-002 — Get Single Post
+
+### Objective
+Verify that the API successfully retrieves a single post using its unique ID.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-002 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/posts/1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Post ID | ID equals 1 | PASS |
+| 3 | User ID | userId exists | PASS |
+| 4 | Post title | Non-empty string | PASS |
+| 5 | Post body | Non-empty string | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+
+### Evidence
+
+![API-002 Test Results](evidence/API-002_Get_Single_Post_5_Tests_Passed.png)
+
+### Conclusion
+
+The endpoint successfully retrieved the requested post. All five automated assertions passed, confirming the expected response status and required response fields.
