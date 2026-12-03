@@ -114,3 +114,45 @@ Verify that the API successfully retrieves a single post using its unique ID.
 ### Conclusion
 
 The endpoint successfully retrieved the requested post. All five automated assertions passed, confirming the expected response status and required response fields.
+
+## API-003 — Create a Post
+
+### Objective
+Verify that the API accepts a POST request and returns the expected response when creating a post.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-003 |
+| Method | POST |
+| Endpoint | `https://jsonplaceholder.typicode.com/posts` |
+| Expected Status Code | 201 Created |
+| Actual Status Code | 201 Created |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 201 Created | PASS |
+| 2 | Generated ID | ID exists in response | PASS |
+| 3 | Post title | Matches submitted title | PASS |
+| 4 | Post body | Matches submitted body | PASS |
+| 5 | User ID | Equals 1 | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+- Response time: 367 ms
+
+### Evidence
+
+![API-003 Test Results](evidence/API-003_Create_Post_5_Tests_Passed.png)
+
+### Conclusion
+
+The API successfully processed the POST request and returned a 201 Created status. All five automated assertions passed. JSONPlaceholder simulates resource creation; the created post is not permanently stored.
