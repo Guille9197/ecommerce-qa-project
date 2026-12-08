@@ -198,3 +198,46 @@ Verify that the API retrieves comments associated with a specific post ID.
 ### Conclusion
 
 The endpoint successfully retrieved the comments associated with post ID 1. All five automated assertions passed.
+
+## API-005 — Get Posts by User ID
+
+### Objective
+Verify that the API retrieves posts belonging to a specific user using a query parameter.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-005 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/posts?userId=1` |
+| Query Parameter | `userId=1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Response count | Exactly 10 posts | PASS |
+| 3 | User ID | All posts belong to user ID 1 | PASS |
+| 4 | Title field | Every post has a non-empty title | PASS |
+| 5 | Body field | Every post has a non-empty body | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+- Response time: 82 ms
+
+### Evidence
+
+![API-005 Test Results](evidence/API-005_Get_Posts_by_User_ID_5_Tests_Passed.png)
+
+### Conclusion
+
+The endpoint successfully retrieved the 10 posts associated with user ID 1. All five automated assertions passed.
