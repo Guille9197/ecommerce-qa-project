@@ -322,3 +322,52 @@ Verify that the API successfully updates an existing post using a PUT request.
 The API successfully processed the PUT request and returned the updated post data. All five automated assertions passed.
 
 Note: JSONPlaceholder simulates the update response; changes are not permanently stored.
+
+## API-008 — Partially Update a Post
+
+### Objective
+Verify that the API can partially update an existing post using the PATCH method while preserving fields that were not modified.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-008 |
+| Method | PATCH |
+| Endpoint | `https://jsonplaceholder.typicode.com/posts/1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Request Body
+
+```json
+{
+  "title": "Partially Updated QA Portfolio Test"
+}
+```
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Post ID | ID equals 1 | PASS |
+| 3 | Updated title | Matches the new title | PASS |
+| 4 | User ID | Equals 1 | PASS |
+| 5 | Post body | Remains present and non-empty | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+
+### Evidence
+
+![API-008 Test Results](evidence/API-008_Partially_Update_Post_5_Tests_Passed.png)
+
+### Conclusion
+
+The API successfully processed the partial update request. The title was updated while the other expected post information remained available in the response. All five automated assertions passed.
