@@ -279,3 +279,46 @@ Verify that the API correctly handles requests for a post that does not exist.
 ### Conclusion
 
 The API correctly returned a 404 Not Found status when requesting a non-existing post. Both automated assertions passed, confirming that the API handles requests for unavailable resources as expected.
+
+## API-007 — Update an Existing Post
+
+### Objective
+Verify that the API successfully updates an existing post using a PUT request.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-007 |
+| Method | PUT |
+| Endpoint | `https://jsonplaceholder.typicode.com/posts/1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Post ID | ID equals 1 | PASS |
+| 3 | Updated title | Matches submitted title | PASS |
+| 4 | Updated body | Matches submitted body | PASS |
+| 5 | User ID | ID equals 1 | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+
+### Evidence
+
+![API-007 Test Results](evidence/API-007_Update_Existing_Post_5_Tests_Passed.png)
+
+### Conclusion
+
+The API successfully processed the PUT request and returned the updated post data. All five automated assertions passed.
+
+Note: JSONPlaceholder simulates the update response; changes are not permanently stored.
