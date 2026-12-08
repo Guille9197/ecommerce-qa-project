@@ -452,3 +452,44 @@ Verify that the API successfully retrieves a user's details using their unique I
 ### Conclusion
 
 The endpoint successfully retrieved the requested user's information. All five automated assertions passed, confirming the response status and the presence and format of the expected user details.
+
+## API-011 — Get Albums by User ID
+
+### Objective
+Verify that the API successfully retrieves all albums associated with a specific user ID.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-011 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/albums?userId=1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Album count | Exactly 10 albums | PASS |
+| 3 | User ID | All albums belong to user ID 1 | PASS |
+| 4 | Album ID | Every album has an ID | PASS |
+| 5 | Album title | Every album has a non-empty title | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+
+### Evidence
+
+![API-011 Test Results](evidence/API-011_Get_Albums_by_User_ID_Test_Results.png)
+
+### Conclusion
+
+The endpoint successfully retrieved the 10 albums associated with user ID 1. All five automated assertions passed.
