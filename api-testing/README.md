@@ -241,3 +241,41 @@ Verify that the API retrieves posts belonging to a specific user using a query p
 ### Conclusion
 
 The endpoint successfully retrieved the 10 posts associated with user ID 1. All five automated assertions passed.
+
+## API-006 — Get Non-Existing Post
+
+### Objective
+Verify that the API correctly handles requests for a post that does not exist.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-006 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/posts/9999` |
+| Expected Status Code | 404 Not Found |
+| Actual Status Code | 404 Not Found |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 404 Not Found | PASS |
+| 2 | Response body | Empty JSON object | PASS |
+
+### Execution Summary
+
+- Total assertions: 2
+- Passed: 2
+- Failed: 0
+- Pass rate: 100%
+
+### Evidence
+
+![API-006 Test Results](evidence/API-006_Get_Non_Existing_Post_2_Tests_Passed.png)
+
+### Conclusion
+
+The API correctly returned a 404 Not Found status when requesting a non-existing post. Both automated assertions passed, confirming that the API handles requests for unavailable resources as expected.
