@@ -371,3 +371,43 @@ Verify that the API can partially update an existing post using the PATCH method
 ### Conclusion
 
 The API successfully processed the partial update request. The title was updated while the other expected post information remained available in the response. All five automated assertions passed.
+
+## API-009 — Delete an Existing Post
+
+### Objective
+Verify that the API successfully processes a request to delete an existing post using the DELETE method.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-009 |
+| Method | DELETE |
+| Endpoint | `https://jsonplaceholder.typicode.com/posts/1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Response body | Empty JSON object | PASS |
+
+### Execution Summary
+
+- Total assertions: 2
+- Passed: 2
+- Failed: 0
+- Pass rate: 100%
+
+### Evidence
+
+![API-009 Test Results](evidence/API-009_Delete_Existing_Post_2_Tests_Passed.png)
+
+### Conclusion
+
+The API successfully processed the DELETE request and returned the expected HTTP status code and empty JSON response. Both automated assertions passed.
+
+Note: JSONPlaceholder simulates deletion. This request does not permanently delete data from a real database.
