@@ -156,3 +156,45 @@ Verify that the API accepts a POST request and returns the expected response whe
 ### Conclusion
 
 The API successfully processed the POST request and returned a 201 Created status. All five automated assertions passed. JSONPlaceholder simulates resource creation; the created post is not permanently stored.
+
+## API-004 — Get Comments by Post ID
+
+### Objective
+Verify that the API retrieves comments associated with a specific post ID.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-004 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/posts/1/comments` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Comments collection | Non-empty array | PASS |
+| 3 | Post ID | All comments belong to post ID 1 | PASS |
+| 4 | Email field | Every comment has a non-empty email | PASS |
+| 5 | Body field | Every comment has a non-empty body | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+- Response time: 167 ms
+
+### Evidence
+
+![API-004 Test Results](evidence/API-004_Get_Comments_by_Post_ID_5_Tests_Passed.png)
+
+### Conclusion
+
+The endpoint successfully retrieved the comments associated with post ID 1. All five automated assertions passed.
