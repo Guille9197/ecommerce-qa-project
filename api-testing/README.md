@@ -411,3 +411,44 @@ Verify that the API successfully processes a request to delete an existing post 
 The API successfully processed the DELETE request and returned the expected HTTP status code and empty JSON response. Both automated assertions passed.
 
 Note: JSONPlaceholder simulates deletion. This request does not permanently delete data from a real database.
+
+## API-010 — Get User Details
+
+### Objective
+Verify that the API successfully retrieves a user's details using their unique ID and returns the expected user information.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-010 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/users/1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | User ID | ID equals 1 | PASS |
+| 3 | User name | Non-empty string | PASS |
+| 4 | Email format | Valid email format | PASS |
+| 5 | Phone number | Phone number exists | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+
+### Evidence
+
+![API-010 Test Results](evidence/API-010_Get_User_Details_Test_Results.png)
+
+### Conclusion
+
+The endpoint successfully retrieved the requested user's information. All five automated assertions passed, confirming the response status and the presence and format of the expected user details.
