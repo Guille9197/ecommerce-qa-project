@@ -493,3 +493,45 @@ Verify that the API successfully retrieves all albums associated with a specific
 ### Conclusion
 
 The endpoint successfully retrieved the 10 albums associated with user ID 1. All five automated assertions passed.
+
+## API-012 — Get Comments by Post ID
+
+### Objective
+Verify that the API successfully retrieves comments associated with a specific post ID.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-012 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/comments?postId=1` |
+| Query Parameter | `postId=1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Number of comments | Exactly 5 comments | PASS |
+| 3 | Post association | All comments belong to post ID 1 | PASS |
+| 4 | Email validation | Every comment has a valid email format | PASS |
+| 5 | Required fields | Every comment has a name and body | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+
+### Evidence
+
+![API-012 Test Results](evidence/API-012_Get_Comments_By_Post_ID_5_Tests_Passed.png)
+
+### Conclusion
+
+The endpoint successfully retrieved the comments associated with post ID 1. All five automated assertions passed, confirming the response status, comment count, post association, email format, and required comment fields.
