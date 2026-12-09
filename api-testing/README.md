@@ -621,3 +621,46 @@ Verify that the API retrieves all todos associated with a specific user ID.
 ### Conclusion
 
 The endpoint successfully retrieved all 20 todos associated with user ID 1. All five automated assertions passed, confirming the response status, user association, todo information, and completed field data type.
+
+## API-015 — Get Posts with Pagination
+
+### Objective
+Verify that the API correctly retrieves posts using pagination parameters.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-015 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/posts?_page=1&_limit=10` |
+| Query Parameters | `_page=1`, `_limit=10` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Response Time | 346 ms |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Response count | Exactly 10 posts | PASS |
+| 3 | Pagination | Posts belong to page 1 | PASS |
+| 4 | Post fields | Each post has an ID and title | PASS |
+| 5 | User ID | Each post has a valid user ID | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+
+### Evidence
+
+![API-015 Test Results](evidence/API-015_Get_Posts_With_Pagination.png)
+
+### Conclusion
+
+The endpoint successfully retrieved 10 posts using pagination parameters. All five automated assertions passed.
