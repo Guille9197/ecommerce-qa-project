@@ -578,3 +578,46 @@ Verify that the API retrieves all photos associated with a specific album ID.
 ### Conclusion
 
 The endpoint successfully retrieved all 50 photos associated with album ID 1. All five automated assertions passed, confirming the response status, album association, photo information, and image URL formats.
+
+## API-014 — Get Todos by User ID
+
+### Objective
+Verify that the API retrieves all todos associated with a specific user ID.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-014 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/todos?userId=1` |
+| Query Parameter | `userId=1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Number of todos | Exactly 20 todos | PASS |
+| 3 | User association | All todos belong to user ID 1 | PASS |
+| 4 | Todo information | Each todo has an ID and title | PASS |
+| 5 | Completed field | Each todo has a boolean value | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+- Response time: 313 ms
+
+### Evidence
+
+![API-014 Test Results](evidence/API-014_Get_Todos_By_User_ID.png)
+
+### Conclusion
+
+The endpoint successfully retrieved all 20 todos associated with user ID 1. All five automated assertions passed, confirming the response status, user association, todo information, and completed field data type.
