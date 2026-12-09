@@ -535,3 +535,46 @@ Verify that the API successfully retrieves comments associated with a specific p
 ### Conclusion
 
 The endpoint successfully retrieved the comments associated with post ID 1. All five automated assertions passed, confirming the response status, comment count, post association, email format, and required comment fields.
+
+## API-013 — Get Photos by Album ID
+
+### Objective
+Verify that the API retrieves all photos associated with a specific album ID.
+
+### Request Details
+
+| Field | Value |
+|---|---|
+| Test Case ID | API-013 |
+| Method | GET |
+| Endpoint | `https://jsonplaceholder.typicode.com/photos?albumId=1` |
+| Query Parameter | `albumId=1` |
+| Expected Status Code | 200 OK |
+| Actual Status Code | 200 OK |
+| Result | PASS |
+
+### Test Scenarios
+
+| # | Validation | Expected Result | Status |
+|---|---|---|---|
+| 1 | HTTP status code | 200 OK | PASS |
+| 2 | Number of photos | Exactly 50 photos | PASS |
+| 3 | Album association | All photos belong to album ID 1 | PASS |
+| 4 | Photo information | Each photo has an ID and title | PASS |
+| 5 | Image URLs | Each photo has valid image URLs | PASS |
+
+### Execution Summary
+
+- Total assertions: 5
+- Passed: 5
+- Failed: 0
+- Pass rate: 100%
+- Response time: 76 ms
+
+### Evidence
+
+![API-013 Test Results](evidence/API-013_Get_Photos_By_Album_ID.png)
+
+### Conclusion
+
+The endpoint successfully retrieved all 50 photos associated with album ID 1. All five automated assertions passed, confirming the response status, album association, photo information, and image URL formats.
