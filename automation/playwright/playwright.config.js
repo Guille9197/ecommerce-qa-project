@@ -33,7 +33,7 @@ export default defineConfig({
     // Configure Chromium launch options.
     launchOptions: {
       // Slow down test actions so they are easier to observe.
-      slowMo: 1200,
+      slowMo: process.env.CI ? 0 : 1200,
 
       // Disable browser notifications and notification prompts.
       args: [
