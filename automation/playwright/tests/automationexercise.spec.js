@@ -188,8 +188,8 @@ test('TC-AUTO-007 - Account creation requires mandatory fields', async ({ page }
 });
 
 
-// TC-AUTO-008: Verify that signup rejects an invalid email format.
-test('TC-AUTO-008 - Signup rejects invalid email format', async ({ page }) => {
+// TC-AUTO-008-1: Verify that signup rejects an invalid email format.
+test('TC-AUTO-008-1 - Signup rejects invalid email format', async ({ page }) => {
 
   // Navigate to the login and signup page.
   await page.goto('https://automationexercise.com/login');
@@ -209,6 +209,7 @@ test('TC-AUTO-008 - Signup rejects invalid email format', async ({ page }) => {
     true
   );
 });
+
 
 
 // TC-AUTO-008: Verify that a user can create an account with valid information.
@@ -246,12 +247,24 @@ test('TC-AUTO-008 - Complete signup with valid account information', async ({ pa
   await page.locator('#zipcode').fill('12345');
   await page.locator('#mobile_number').fill('1234567890');
 
-  // Submit the registration form.
-  await page.getByRole('button', { name: 'Create Account' }).click();
+  // Wait for the account creation page to load while submitting the form.
+  await Promise.all([
+    page.waitForURL('**/account_created', { waitUntil: 'domcontentloaded' }),
+    page.getByRole('button', { name: 'Create Account' }).click()
+  ]);
 
   // Verify that the account was created successfully.
-  await expect(page.getByText('ACCOUNT CREATED!')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Account Created!' })).toBeVisible();
+
+  // Capture evidence of successful account creation.
+  await page.screenshot({
+    path: 'test-results/TC-AUTO-008-account-created.png',
+    fullPage: true
+  });
+
 });
+
+
 
 
 
@@ -260,16 +273,22 @@ test('TC-AUTO-008 - Complete signup with valid account information', async ({ pa
 // TC-AUTO-009: Verify that a registered user can delete their account.
 test('TC-AUTO-009 - Delete registered account', async ({ page }) => {
 
-  // Navigate to the signup page.
-  await page.goto('https://automationexercise.com/login');
+  // Navigate to the login and signup page.
+  await page.goto('https://automationexercise.com/login', {
+    waitUntil: 'domcontentloaded'
+  });
+
+  // Close an advertisement if one is visible.
   await closeAdIfVisible(page);
 
-  // Generate a unique email address.
+  // Generate a unique email address for this test execution.
   const uniqueEmail = `qa${Date.now()}@example.com`;
 
-  // Submit initial signup information.
+  // Enter the initial signup information.
   await page.locator('[data-qa="signup-name"]').fill('QA Automation');
   await page.locator('[data-qa="signup-email"]').fill(uniqueEmail);
+
+  // Submit the signup form.
   await page.getByRole('button', { name: 'Signup' }).click();
 
   // Complete account information.
@@ -289,35 +308,53 @@ test('TC-AUTO-009 - Delete registered account', async ({ page }) => {
   await page.locator('#zipcode').fill('12345');
   await page.locator('#mobile_number').fill('1234567890');
 
-  // Create the account.
+  // Submit the account creation form.
   await page.getByRole('button', { name: 'Create Account' }).click();
 
-  // Verify successful account creation.
-  await expect(page.getByText('ACCOUNT CREATED!')).toBeVisible();
+// Wait for the account creation response.
+await page.waitForTimeout(3000);
 
-    // Navigate to the homepage after account creation.
-  await page.goto('https://automationexercise.com/');
+// Capture the current URL for debugging.
+console.log('URL after account creation:', page.url());
 
-  // Close an advertisement if one appears.
-  await closeAdIfVisible(page);
+// Capture the visible page content.
+console.log(
+  'Page content after account creation:',
+  (await page.locator('body').innerText()).slice(0, 3000)
+);
+
+// Capture a screenshot of the current page.
+await page.screenshot({
+  path: 'test-results/TC-AUTO-009-after-registration.png',
+  fullPage: true
+});
+
+  // Verify that the account was successfully created.
+  await expect(
+    page.getByText('ACCOUNT CREATED!', { exact: true })
+  ).toBeVisible({ timeout: 15000 });
+
+  // Continue to the homepage.
+  await page.getByRole('link', { name: 'Continue' }).click();
 
   // Verify that the newly registered user is logged in.
   await expect(
     page.getByText(/Logged in as/i)
-  ).toBeVisible({ timeout: 20000 });
+  ).toBeVisible({ timeout: 15000 });
 
-  // Navigate to the account deletion endpoint.
-  // This bypasses the advertisement-interrupted navigation link.
-  await page.goto('https://automationexercise.com/delete_account', {
-    waitUntil: 'domcontentloaded'
-  });
+  // Close an advertisement if one is visible.
+  await closeAdIfVisible(page);
+
+  // Click the account deletion link available to the logged-in user.
+  await page.getByRole('link', { name: 'Delete Account' }).click();
 
   // Verify that the account was successfully deleted.
   await expect(
     page.getByText(/ACCOUNT DELETED/i)
   ).toBeVisible({ timeout: 15000 });
 
-}); // Close TC-AUTO-009.
+});
+
 
 
 // TC-AUTO-010: Verify that a logged-in user can log out.
