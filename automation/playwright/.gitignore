@@ -6,3 +6,14 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+# Exclude installed Node.js dependencies
+node_modules/
+
+# Exclude generated Playwright test results
+test-results/
+
+# Exclude generated Playwright HTML reports
+playwright-report/
+
+# Exclude debug output
+playwright/.cache/
